@@ -45,4 +45,4 @@ Every dataset, paper, library, font and design resource used by Lunar Landing Si
 - Recorded from the app with headless Google Chrome (DevTools screencast) and cut with FFmpeg (https://ffmpeg.org). No stock footage, music or voice.
 
 ## AI assistance
-- Claude by Anthropic helped write the code, the text and the demo video scripts, under the direction of the team. Every number in the app comes from the NASA data and checks above.
+- Claude by Anthropic helped write the code, the text and the demo video scripts, under my direction. Every number in the app comes from the NASA data and checks above.

@@ -4,7 +4,7 @@ Compare lunar landing sites and dates by what matters most at the south pole: ca
 
 **Live app: https://shackleton-ridge.netlify.app** (runs in any modern browser, nothing to install)
 
-Built for the NASA Space Apps Challenge 2026, challenge "Lunar Landing Site Navigator", by team Shackleton Ridge. Not an official NASA website.
+Built for the NASA Space Apps Challenge 2026, challenge "Lunar Landing Site Navigator", by Shackleton Ridge, a one-person team. Not an official NASA website.
 
 ![Explore view: the Sun and Earth over the terrain horizon at Connecting Ridge, with the mission timeline](web/public/screenshots/explore.png)
 
@@ -93,7 +93,7 @@ The full list is in [REFERENCES.md](REFERENCES.md).
 
 ## Use of AI
 
-The code and text in this repository were written with help from Claude, an AI model by Anthropic, under the direction of the team, and reviewed and tested by the team. All numbers in the app come from NASA data and the validation above, not from an AI model. The demo video is a screen recording of the app; the scripts that record and cut it were written with Claude, so the video carries a visible "Made with AI assistance" mark. No AI image, video or voice generator was used.
+The code and text in this repository were written with help from Claude, an AI model by Anthropic, under my direction, and I reviewed and tested them. All numbers in the app come from NASA data and the validation above, not from an AI model. The demo video is a screen recording of the app; the scripts that record and cut it were written with Claude, so the video carries a visible "Made with AI assistance" mark. No AI image, video or voice generator was used.
 
 ## License
 

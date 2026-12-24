@@ -380,8 +380,8 @@ export function AboutPage() {
 
         <h2>Use of AI</h2>
         <p>
-          The code and text of this project were written with help from Claude, an AI model by Anthropic, working under the direction of the team. All
-          numbers shown in the app come from NASA data and the validation above, not from an AI model.
+          The code and text of this project were written with help from Claude, an AI model by Anthropic, working under my direction. Shackleton
+          Ridge is a one-person team. All numbers shown in the app come from NASA data and the validation above, not from an AI model.
         </p>
       </article>
     </main>
